@@ -1,0 +1,77 @@
+{
+  "model": "catboost_lag_residual",
+  "target": "total system rentals per hour",
+  "prediction_reading": "prediction + lag_24h",
+  "cv": {
+    "folds": 5,
+    "mae": 158.6,
+    "rmse": 273.63,
+    "mae_interval_95": [
+      132.49,
+      184.7
+    ],
+    "rmse_interval_95": [
+      235.3,
+      311.96
+    ],
+    "interval_method": "95% t-interval from the 5 fold scores (4 df)",
+    "fold_scores": [
+      {
+        "fold": 1,
+        "mae": 133.37,
+        "rmse": 243.14
+      },
+      {
+        "fold": 2,
+        "mae": 185.52,
+        "rmse": 316.01
+      },
+      {
+        "fold": 3,
+        "mae": 151.3,
+        "rmse": 243.88
+      },
+      {
+        "fold": 4,
+        "mae": 148.41,
+        "rmse": 278.0
+      },
+      {
+        "fold": 5,
+        "mae": 174.39,
+        "rmse": 287.13
+      }
+    ]
+  },
+  "holdout": {
+    "mae": 122.74,
+    "rmse": 205.3,
+    "scored_rows": 5333,
+    "first_hour": "2022-10-21 19:00:00",
+    "last_hour": "2023-05-31 23:00:00",
+    "mae_from_scored_rows": 141.05,
+    "rmse_from_scored_rows": 243.84,
+    "mae_interval_95_bootstrap": [
+      135.69,
+      146.44
+    ],
+    "copy_yesterday_mae_same_rows": 147.03
+  },
+  "params_source": "model.joblib (saved params)",
+  "params": {
+    "iterations": 399,
+    "learning_rate": 0.014232481058664603,
+    "depth": 10,
+    "l2_leaf_reg": 8.504457017288837,
+    "bagging_temperature": 0.489134774614017,
+    "rsm": 0.5357695204124925,
+    "random_strength": 1.8225192889938433,
+    "border_count": 99
+  },
+  "cv_mae": 158.6,
+  "cv_rmse": 273.63,
+  "cv_mae_interval": [
+    132.49,
+    184.7
+  ]
+}

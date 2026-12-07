@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Night crew sheet: Wednesday, May 31, 2023</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  @page {
+    size: letter portrait;
+    margin: 0.75in;
+  }
+  body {
+    font-family: Georgia, "Times New Roman", serif;
+    color: #111111;
+    background: #ffffff;
+    font-size: 11pt;
+    line-height: 1.35;
+  }
+  .page {
+    max-width: 7in;
+    margin: 0 auto;
+    padding: 0.25in 0;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  h1 {
+    font-size: 16pt;
+    font-weight: 700;
+    margin-bottom: 6px;
+  }
+  .rule {
+    border: none;
+    border-top: 1px solid #333333;
+    margin: 10px 0 16px;
+  }
+  .row {
+    margin-bottom: 14px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .label {
+    font-size: 9pt;
+    color: #555555;
+    text-transform: none;
+    margin-bottom: 2px;
+  }
+  .value {
+    font-size: 14pt;
+    font-weight: 700;
+    color: #000000;
+  }
+  .footer {
+    color: #555555;
+    font-size: 9pt;
+    margin-top: 8px;
+    page-break-inside: avoid;
+    break-inside: avoid;
+  }
+  .footer p { margin: 4px 0; }
+  .fine {
+    color: #666666;
+    font-size: 8pt;
+    margin-top: 14px;
+  }
+  @media print {
+    body { background: #fff; color: #111; }
+    .page {
+      max-width: none;
+      padding: 0;
+    }
+    .row, .footer, .fine, h1 {
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+  }
+</style>
+</head>
+<body>
+  <div class="page">
+    <h1>Night crew sheet: Wednesday, May 31, 2023</h1>
+    <hr class="rule">
+    
+        <div class="row">
+          <div class="label">Busiest hours</div>
+          <div class="value">4 PM, 5 PM, 6 PM</div>
+        </div>
+
+        <div class="row">
+          <div class="label">Finish rebalancing by</div>
+          <div class="value">4 PM</div>
+        </div>
+
+        <div class="row">
+          <div class="label">Expected total (best case)</div>
+          <div class="value">9,249–15,651 rentals</div>
+        </div>
+
+        <div class="row">
+          <div class="label">Expected total (worst case)</div>
+          <div class="value">7,998–16,902 rentals</div>
+        </div>
+
+        <div class="row">
+          <div class="label">Hours to double-check</div>
+          <div class="value">6 PM (check)</div>
+        </div>
+    <hr class="rule">
+    <div class="footer">
+      <p>Whole-system hourly totals only, no station data.</p>
+      <p>Tested Oct–May only, not summer.</p>
+      <p>Typical error (per hour): 133.37–185.52 rentals per hour.</p>
+      <p>A guide, not an order. CV MAE 158.60, RMSE 273.63.</p>
+    </div>
+    <p class="fine">Forecast for a past date: what the model would have said the night before.</p>
+  </div>
+</body>
+</html>

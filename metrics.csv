@@ -1,0 +1,9 @@
+model,fold,accuracy,precision,recall,f1,roc_auc,pr_auc,mae,rmse
+catboost_lag_residual,1,,,,,,,133.369513,243.137126
+catboost_lag_residual,2,,,,,,,185.521919,316.013861
+catboost_lag_residual,3,,,,,,,151.300044,243.882039
+catboost_lag_residual,4,,,,,,,148.405728,277.996000
+catboost_lag_residual,5,,,,,,,174.392822,287.127715
+catboost_lag_residual,average,,,,,,,158.598005,273.631348
+catboost_lag_residual,range,,,,,,,52.152406,72.876735
+catboost_lag_residual,holdout,,,,,,,122.740916,205.295239
